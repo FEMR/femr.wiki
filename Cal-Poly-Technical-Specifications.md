@@ -10,9 +10,13 @@
 
 ## 2021-2022
 [Chain Gang - Central DB and data reconcile](https://github.com/FEMR/documentation/blob/master/Cal%20Poly/2021-2022/Chain%20Gang%20-%20Technical%20Specifications-3.pdf)
+
 [Tremr - Triage UI](https://github.com/FEMR/documentation/blob/master/Cal%20Poly/2021-2022/Tremr%20Technical%20Spec.pdf)
 
 ## 2021-2022
+[Skeletubbies - ICD10 Coder Application](https://github.com/FEMR/documentation/blob/master/Cal%20Poly/2022-2023/SkeleTubbies_TechnicalSpec.pdf)
+
+[Fibula - Self-Building Kit/Docker](https://github.com/FEMR/documentation/blob/master/Cal%20Poly/2022-2023/fIBULA_TechSpec.pdf)
 
 ## 2022-2023
 
