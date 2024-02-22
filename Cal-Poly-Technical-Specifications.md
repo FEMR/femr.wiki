@@ -1,4 +1,4 @@
-# Welcome to the femr wiki!
+# Welcome to the Cal Poly Documentation wiki!
 
 ## 2020-2021
 
