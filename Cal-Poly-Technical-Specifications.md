@@ -13,14 +13,9 @@
 
 [Tremr - Triage UI](https://github.com/FEMR/documentation/blob/master/Cal%20Poly/2021-2022/Tremr%20Technical%20Spec.pdf)
 
-## 2021-2022
+## 2022-2023
 [Skeletubbies - ICD10 Coder Application](https://github.com/FEMR/documentation/blob/master/Cal%20Poly/2022-2023/SkeleTubbies_TechnicalSpec.pdf)
 
 [Fibula - Self-Building Kit/Docker](https://github.com/FEMR/documentation/blob/master/Cal%20Poly/2022-2023/fIBULA_TechSpec.pdf)
 
-## 2022-2023
-
 ## 2023-2024
-
-### Team1
-
