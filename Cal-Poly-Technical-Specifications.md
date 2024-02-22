@@ -2,13 +2,15 @@
 
 ## 2020-2021
 
-[Feather](https://github.com/FEMR/documentation/blob/master/Cal%20Poly/2020-2021/Feather%20Tech%20Spec.pdf)
+[Feather - Kit Backup](https://github.com/FEMR/documentation/blob/master/Cal%20Poly/2020-2021/Feather%20Tech%20Spec.pdf)
 
-[Team Lemur](https://github.com/FEMR/documentation/blob/master/Cal%20Poly/2020-2021/Team%20Lemur%20Tech%20Spec.pdf)
+[Team Lemur - Kit Upgrade, Central DB](https://github.com/FEMR/documentation/blob/master/Cal%20Poly/2020-2021/Team%20Lemur%20Tech%20Spec.pdf)
 
 [ZZS - Fuzzy Matching](https://github.com/FEMR/documentation/blob/master/Cal%20Poly/2020-2021/ZZS%20Tech%20Spec.pdf)
 
 ## 2021-2022
+[Chain Gang - Central DB and data reconcile](https://github.com/FEMR/documentation/blob/master/Cal%20Poly/2021-2022/Chain%20Gang%20-%20Technical%20Specifications-3.pdf)
+[Tremr - Triage UI](https://github.com/FEMR/documentation/blob/master/Cal%20Poly/2021-2022/Tremr%20Technical%20Spec.pdf)
 
 ## 2021-2022
 
